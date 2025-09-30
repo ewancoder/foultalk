@@ -2,6 +2,11 @@ using Microsoft.AspNetCore.Http.HttpResults;
 
 namespace FoulTalk.Api;
 
+// APIs:
+// Character (create, update, delete).
+// Conversation (create, update, delete, add character - returns participant, remove participant).
+// Participant (domain logic, returned from conversation above).
+
 public static class CharactersApi
 {
     public static RouteGroupBuilder MapCharactersApi(this RouteGroupBuilder charactersGroup)
