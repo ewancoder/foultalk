@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="LICENSE" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="FoulTalk.Api/FoulTalk.Api.csproj" Id="8ffa1a09-f1f9-4ed7-b9c7-3352cfb993be" />
+  <Project Path="FoulTalk.ConsoleTestApp/FoulTalk.ConsoleTestApp.csproj" Id="77bad574-b241-4a59-84d8-bfa5a84fe000" />
+</Solution>
